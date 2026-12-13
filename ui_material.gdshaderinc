@@ -1,0 +1,23 @@
+// Umbrella header for the ui_material shader include library.
+
+#include "utilities/aspect_ratio.gdshaderinc"
+#include "utilities/ease_curves.gdshaderinc"
+#include "utilities/pattern.gdshaderinc"
+#include "utilities/ping_pong.gdshaderinc"
+#include "utilities/pixelate.gdshaderinc"
+#include "utilities/random.gdshaderinc"
+#include "utilities/remappable_gradient.gdshaderinc"
+#include "utilities/stepped_gradient.gdshaderinc"
+#include "utilities/weighted_corners.gdshaderinc"
+
+#include "utilities/time.gdshaderinc"
+#include "utilities/transform.gdshaderinc"
+#include "utilities/distortion.gdshaderinc"
+#include "sdf/sdf_shape.gdshaderinc"
+#include "sdf/sdf_circle.gdshaderinc"
+#include "sdf/sdf_hexagon.gdshaderinc"
+#include "sdf/sdf_box.gdshaderinc"
+#include "sdf/sdf_triangle.gdshaderinc"
+#include "sdf/sdf_wave.gdshaderinc"
+#include "sdf/sdf_operation.gdshaderinc"
+#include "utilities/mask.gdshaderinc"
