@@ -2,6 +2,8 @@
 
 A reusable Godot 4.7 `canvas_item` shader include library for procedural UI materials, providing helpers for UV transforms, gradients, time, SDF shapes, masks, patterns, and distortions.
 
+The core concepts and shader design are inspired by Epic Games' [UI Material Lab](https://www.fab.com/listings/69680f34-e5d2-44e6-b023-f054bbf629eb).
+
 ## Installation
 
 Place this repository at `addons/ui_material` in your Godot project using any Git workflow you prefer:
