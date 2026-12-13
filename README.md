@@ -29,6 +29,10 @@ shader_type canvas_item;
 #include "res://addons/ui_material/ui_material.gdshaderinc"
 ```
 
+## Examples
+
+For an interactive Godot showcase demonstrating the shaders and utilities in this library, see [godot_material_lab_example](https://github.com/NeonPrint/godot_material_lab_example.git).
+
 ## License
 
 This project is released under the MIT License. See [LICENSE](LICENSE).
